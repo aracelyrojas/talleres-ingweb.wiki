@@ -1,0 +1,4 @@
+### Taller 0 
+
+Comenzamos a utilizar los comandos de git, creando un glosario y añadiendo nuestros datos.
+Todo se subio a traves de la cmd.
